@@ -1,0 +1,2 @@
+# Contributing
+Propose a meaningful editorial or functional improvement with source provenance. Change src/ or tools/ and regenerate site/, then run every documented static, model, interaction and loopback check. Exercise the actual keyboard/pointer/touch controls in existing Chrome if available. Explain the specific behavior and edge cases tested. Avoid copied assets, external form submission, real records, fake business claims, dependencies without review and unverified publication claims.
